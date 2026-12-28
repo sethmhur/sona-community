@@ -1,0 +1,18 @@
+{
+  "name": "sona-irc",
+  "about": "IRC in a window made for screen readers",
+  "author": "sethmhur",
+  "homepage": "https://github.com/sethmhur/sona-irc",
+  "source": {
+    "type": "github",
+    "owner": "sethmhur",
+    "repo": "sona-irc",
+    "rev": "fa9a49267662b2114136c589845c9c0a95975a3b",
+    "hash": "sha256-ExTAHB2A328QtYh3qDTftS4EuqANubQD9TNAdZIrx9k="
+  },
+  "license": "AGPL-3.0-only",
+  "recipe": {
+    "kind": "flake",
+    "package": "default"
+  }
+}
