@@ -1,17 +1,18 @@
 {
   "name": "sona-pet",
-  "about": "Accessible tests and drills for Sona",
-  "author": "sethmhur",
-  "homepage": "https://github.com/sethmhur/sona-pet",
+  "about": "Accessible irc client for sona based off of sona chat",
+  "author": "seth",
+  "homepage": "https://github.com/sethmhur/sona-irc",
   "source": {
     "type": "github",
     "owner": "sethmhur",
-    "repo": "sona-pet",
-    "rev": "3e64ddea14ea8dbca15cc1dc1e61017069f667fc",
-    "hash": "sha256-ObUH9J+8aGhxYD/Lg8K6V1xepoUBTGdGT1pkFxwTkaM="
+    "repo": "sona-irc",
+    "rev": "84c99332eababc2ac674f07623ebdd22b1260f46",
+    "hash": "sha256-VwvCuyx3b23JvaxLTR65p8gTf+zD3Q7GCqmgMoxthWU="
   },
   "license": "AGPL-3.0-only",
   "recipe": {
-    "kind": "package.nix"
+    "kind": "flake",
+    "package": "default"
   }
 }
