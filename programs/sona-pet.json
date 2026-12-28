@@ -1,0 +1,17 @@
+{
+  "name": "sona-pet",
+  "about": "Accessible tests and drills for Sona",
+  "author": "sethmhur",
+  "homepage": "https://github.com/sethmhur/sona-pet",
+  "source": {
+    "type": "github",
+    "owner": "sethmhur",
+    "repo": "sona-pet",
+    "rev": "3e64ddea14ea8dbca15cc1dc1e61017069f667fc",
+    "hash": "sha256-ObUH9J+8aGhxYD/Lg8K6V1xepoUBTGdGT1pkFxwTkaM="
+  },
+  "license": "AGPL-3.0-only",
+  "recipe": {
+    "kind": "package.nix"
+  }
+}
