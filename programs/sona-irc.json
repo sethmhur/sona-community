@@ -1,14 +1,14 @@
 {
   "name": "sona-irc",
-  "about": "Accessible irc client",
+  "about": "Accessible irc lient",
   "author": "seth",
   "homepage": "https://github.com/sethmhur/sona-irc",
   "source": {
     "type": "github",
     "owner": "sethmhur",
     "repo": "sona-irc",
-    "rev": "84c99332eababc2ac674f07623ebdd22b1260f46",
-    "hash": "sha256-VwvCuyx3b23JvaxLTR65p8gTf+zD3Q7GCqmgMoxthWU="
+    "rev": "d7d0ebca6f91e809655a3b670b076203ccdd6d0f",
+    "hash": "sha256-1BsFP31cf5/X3w3E6143OOxlxgfP6zXAfdaxBVx2vVg="
   },
   "license": "AGPL-3.0-only",
   "recipe": {
