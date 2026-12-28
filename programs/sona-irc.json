@@ -7,8 +7,8 @@
     "type": "github",
     "owner": "sethmhur",
     "repo": "sona-irc",
-    "rev": "d7d0ebca6f91e809655a3b670b076203ccdd6d0f",
-    "hash": "sha256-1BsFP31cf5/X3w3E6143OOxlxgfP6zXAfdaxBVx2vVg="
+    "rev": "707ed80640265d3b8306f4ba8eac6e1a564fc74f",
+    "hash": "sha256-iZKLOAdvRpExaelinPyy4BD0yCvN8hAtkZzBHjVgv3Y="
   },
   "license": "AGPL-3.0-only",
   "recipe": {
